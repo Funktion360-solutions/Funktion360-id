@@ -47,3 +47,6 @@ Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 15191
 
 ## B03 v1 SDK contract increment
 Final Next.js 16.4.5 source ffe8a7e84417944c7a93f5074e173e1e631bb3f0 passed both CI runs 49364394729/49364408273 and CodeQL 49364393836. Added SDK display contracts and shared server transport consumed by ID account; stricter validation, no API wire-format or ownership changes. Ten synthetic test groups; new CI and staging pending.
+
+## B03 SDK verification
+Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 49364980232, including all ten new SDK test groups (confirmed in job 151922029670 logs), locked workspace install, TypeScript, build, isolated RLS and dependency audit. CodeQL 49364968342 in progress at observation. No live transport/producer acceptance. Shared display contracts implemented and CI-tested; ownership and live integration acceptance pending.

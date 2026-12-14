@@ -34,3 +34,6 @@ Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 15191
 
 ## B03 SDK verification plan
 Final framework source ffe8a7e84417944c7a93f5074e173e1e631bb3f0 passed CI 49364394729/49364408273 and CodeQL 49364393836. `packages/identity-client/test/contracts.test.ts` adds ten groups: empty/unavailable, issuer/subject/version, supported role/status, malformed rows, duplicate IDs, field allowlist, product registration compatibility, invalid product rows, duplicate request IDs and collection bounds. New CI pending. Transport/producer staging tests: real bearer validation, wrong client/audience/scope, expired/revoked token, timeouts, oversized responses, no cross-user/cache leak, confirm actual projection compatibility. No live evidence or new authorization.
+
+## B03 SDK CI evidence
+Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 49364980232, including all ten new SDK test groups (confirmed in job 151922029670 logs), locked workspace install, TypeScript, build, isolated RLS and dependency audit. CodeQL 49364968342 in progress at observation. No live transport/producer acceptance.
