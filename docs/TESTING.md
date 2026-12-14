@@ -7,3 +7,6 @@ Next: Node 24, pnpm 11.25.0, pnpm install --frozen-lockfile, pnpm test, pnpm typ
 
 ## CI evidence 2026-12-14
 [Run 49346558823](https://github.com/Funktion360-solutions/Funktion360-id/actions/runs/49346558823), SHA cfa8e14a9fafb7c5a9b8731eea7f07ea946306b2: job 151855890694 passed locked install, tests, typecheck and build; audit job 151855891021 failed. CodeQL PR run 49346556197 passed. Temporary dependency rehearsal uses pinned pnpm, targeted exact version, emits only generated lockfile and checksum, then runs the full checks without credentials or production access. Candidate acceptance requires matching manifest and lockfile committed, normal CI passing, review and release checks.
+
+## Candidate verification
+[Run 49347711104](https://github.com/Funktion360-solutions/Funktion360-id/actions/runs/49347711104), SHA f9613a427430999b46534d0d739a4d2571eadb58, job 151860064104: Next.js 16.4.1 resolved by pinned pnpm; frozen install, tests, typecheck, build and high/critical audit passed. Seven moderate findings remain. Generated pnpm-lock.yaml SHA256 b2ee73f6198ba09d12da99eb8cb5a8d4cc965418c997b1e008cf389a287c0249 verified from job output. Final normal CI on committed manifest/lockfile pending; no deployment or staging acceptance.

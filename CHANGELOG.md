@@ -9,3 +9,6 @@
 
 ## 2026-12-14 · ID-B01 verification
 - Recorded CI results and added a temporary, read-only dependency update rehearsal. No runtime manifest or lockfile change yet.
+
+## 2026-12-14 · framework remediation
+- Upgraded Next.js 16.3.6 to 16.4.1 with registry-generated lockfile verified against SHA256. Removed temporary rehearsal workflow. Candidate tests/build/high-critical audit passed; final CI pending. No deployment.

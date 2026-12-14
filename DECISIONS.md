@@ -15,3 +15,5 @@ Node 24, pinned pnpm 11.25.0 and SHA-pinned actions, read-only permissions, no p
 
 ### ID-009 — dependency remediation (review pending)
 Resolve the smallest supported patched framework version in a temporary read-only CI rehearsal. Commit only the registry-generated lockfile and matching manifest after review; remove the rehearsal workflow. Keep the high/critical audit gate unchanged. No deployment until release review.
+
+ID-009 implementation: exact Next.js 16.4.1 chosen as common patched version per observed audit. Rehearsal passed without suppressing findings; seven moderate findings remain for review. Review and final CI required.

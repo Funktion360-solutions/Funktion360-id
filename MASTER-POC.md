@@ -17,3 +17,5 @@ See BACKLOG.md and docs/TESTING.md. Validate issuer, audience, signature, expiry
 Secret-free CI and additional regression cases for authorization, MFA and recovery boundaries. Acceptance requires observed successful jobs; staging demonstration and live RLS checks remain separate.
 
 ID-B01 verification: baseline functional CI passed; dependency gate remains blocked pending patched framework acceptance. No staging acceptance or rollout.
+
+Framework remediation candidate passed rehearsal 49347711104; normal CI on final manifest/lockfile and release review remain required. No functional scope change.
