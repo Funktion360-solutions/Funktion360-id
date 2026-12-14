@@ -44,3 +44,5 @@ B03: v1 shared display parsers, SDK subpath export, server transport and ten tes
 B03 v1 SDK parsers passed ten new test groups and normal CI on 6317e6a. Next isolated transport tests and v2 contract design, with authority review and live staging still outstanding.
 
 B03 transport tests implemented, v2 proposal documented. Verify CI, owner review and provider capability/claim mapping; then prepare Vores Kok pilot. B02 staging remains blocked.
+
+B03 transport tests and normal CI passed on 6acb6ea (49383007832). Next provider capability and pilot inventory, v2 owner review and staging. No v2 rollout.

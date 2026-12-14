@@ -43,3 +43,6 @@ Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 493
 
 ## B03 transport verification increment
 Parent 50743cefe194c3ee834161ff164092075118f023 passed CI 49365192534/49365204026 and CodeQL 49365193689; earlier SDK CodeQL 49364968342 also passed. Extracted testable Administration transport, retaining server-only wrapper, added ten synthetic test groups and draft docs/IDENTITY-PROTOCOL-V2.md. No producer, dependency, DB, token issuer or deployment changes. New CI pending. Next verify CI, review v2 claim mapping and Vores Kok pilot with owners; B02 staging remains blocked. Rollback: revert transport increment, retain v1 parsers and framework patch.
+
+## Transport source verification
+Source 6acb6ea0db1f8629f0fdb3d5555fd68fdd7078c6 passed ID CI 49383007832, including ten synthetic transport test groups, TypeScript, build, isolated RLS and dependency audit. Other PR CI and CodeQL were in progress at observation. No live network/provider acceptance. Documentation-only follow-up. Next: review provider capabilities and Vores Kok pilot baseline against ADR-ID-001; design staging acceptance without production changes. B02 access remains unresolved.

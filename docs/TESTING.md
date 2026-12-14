@@ -40,3 +40,6 @@ Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 493
 
 ## Transport test increment
 Ten synthetic groups in apps/web/test/administration-transport.test.ts: endpoint/headers, origin, invalid input, network/status/redirect, abort, declared size, streamed size/cancellation, malformed JSON/UTF8, split UTF8 and subject binding, limits. No live network, tokens or provider evidence. New CI pending; prior SDK CodeQL 49364968342 passed.
+
+## Transport source evidence
+Source 6acb6ea0db1f8629f0fdb3d5555fd68fdd7078c6 passed ID CI 49383007832, including ten synthetic transport test groups, TypeScript, build, isolated RLS and dependency audit. Other PR CI and CodeQL were in progress at observation. No live network/provider acceptance.
