@@ -40,3 +40,6 @@ Parent ffe8a7e84417944c7a93f5074e173e1e631bb3f0; final Next.js 16.4.5 CI 4936439
 
 ## B03 SDK source verification
 Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 49364980232, including all ten new SDK test groups (confirmed in job 151922029670 logs), locked workspace install, TypeScript, build, isolated RLS and dependency audit. CodeQL 49364968342 in progress at observation. No live transport/producer acceptance. Documentation-only follow-up. Next: isolate server transport into testable request adapter, exercise trusted destination, headers, timeout, malformed/oversize stream and failures; propose v2 session/audience/scope contract and seek owner review. B02 staging remains blocked. No deployment.
+
+## B03 transport verification increment
+Parent 50743cefe194c3ee834161ff164092075118f023 passed CI 49365192534/49365204026 and CodeQL 49365193689; earlier SDK CodeQL 49364968342 also passed. Extracted testable Administration transport, retaining server-only wrapper, added ten synthetic test groups and draft docs/IDENTITY-PROTOCOL-V2.md. No producer, dependency, DB, token issuer or deployment changes. New CI pending. Next verify CI, review v2 claim mapping and Vores Kok pilot with owners; B02 staging remains blocked. Rollback: revert transport increment, retain v1 parsers and framework patch.

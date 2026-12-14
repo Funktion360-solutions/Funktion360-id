@@ -34,3 +34,6 @@ Private Governance ADR-ID-001 proposes ID for authentication, Administration for
 
 ### ID-015 — v1 display contract consolidation (review pending)
 Reuse private identity-client workspace subpath for pure typed parsers; existing v1 paths, issuer/subject binding, role/status values and null-vs-empty semantics retained. Reject malformed/duplicate organization and request IDs, retain multiple registrations for same system, allow unknown product system names as display only. Return only allowed fields. Server transport retains trusted origin, no redirects/cache, timeout and bounded body. No entitlement or new membership write authority. Live contract compatibility requires staging review.
+
+### ID-016 — transport testability and proposed v2 boundary (review pending)
+Keep server-only wrapper and fixed trusted origin, isolate adapter for synthetic tests, bound response and timeout, reject invalid inputs before fetch. V2 is a proposal only; verified access-token audience/client/scope and session claims must be supported by provider, product authorization stays local.

@@ -42,3 +42,5 @@ B02: 16.4.5 rehearsal passed and exact lockfile committed; verify normal CI. Rem
 B03: v1 shared display parsers, SDK subpath export, server transport and ten test groups implemented. Verify CI, owner review and provider-backed positive/negative integration; v2 scopes/session contracts remain proposed. B02 live staging blocked. Preserve existing wire formats and product-local authorization.
 
 B03 v1 SDK parsers passed ten new test groups and normal CI on 6317e6a. Next isolated transport tests and v2 contract design, with authority review and live staging still outstanding.
+
+B03 transport tests implemented, v2 proposal documented. Verify CI, owner review and provider capability/claim mapping; then prepare Vores Kok pilot. B02 staging remains blocked.

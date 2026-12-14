@@ -37,3 +37,6 @@ Final framework source ffe8a7e84417944c7a93f5074e173e1e631bb3f0 passed CI 493643
 
 ## B03 SDK CI evidence
 Source 6317e6a188d84c505809ea24bea4dc9d9d1a084b passed ID CI 49364967379 and 49364980232, including all ten new SDK test groups (confirmed in job 151922029670 logs), locked workspace install, TypeScript, build, isolated RLS and dependency audit. CodeQL 49364968342 in progress at observation. No live transport/producer acceptance.
+
+## Transport test increment
+Ten synthetic groups in apps/web/test/administration-transport.test.ts: endpoint/headers, origin, invalid input, network/status/redirect, abort, declared size, streamed size/cancellation, malformed JSON/UTF8, split UTF8 and subject binding, limits. No live network, tokens or provider evidence. New CI pending; prior SDK CodeQL 49364968342 passed.

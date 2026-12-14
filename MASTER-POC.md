@@ -30,3 +30,5 @@ ID-B02 database increment: disposable PostgreSQL CI exercises draft profile owne
 B02 dependency remediation candidate 16.4.5 passed; final CI pending. B03 proposes separate identity, operational membership and product authorization ownership, v1 compatibility and reviewed v2 contracts, session revocation boundaries, pilot acceptance. No runtime contract adoption.
 
 B03 v1 shared SDK parsers and server-only Administration transport are implemented in ID; strict wire validation and display projections, no entitlement semantics. Existing producer unchanged. Synthetic CI pending and staging/owner review remain.
+
+B03 transport increment: isolated network adapter tests and draft v2 identity/session specification. Existing v1 contract and authorization boundaries preserved. Runtime v2 not implemented.

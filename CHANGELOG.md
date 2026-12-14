@@ -30,3 +30,6 @@
 
 ## 2026-12-14 · shared v1 display contracts
 - Added SDK contract types, bounded parsers, field allowlisting and server-only Administration transport. Replaced duplicate account display parsing. Added ten test groups; linked existing private workspace SDK with no new external package versions. CI pending. No API producer or production changes.
+
+## 2026-12-14 · identity transport verification
+- Extracted testable server transport, added ten test groups, early invalid input rejection and stream cleanup; documented proposed v2 session protocol. No new dependencies or deployed protocol.
