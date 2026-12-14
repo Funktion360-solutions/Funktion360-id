@@ -30,3 +30,5 @@ ID-B02 staff gate CI passed on 75deb938. Continue B02 with recovery/session revi
 ID-B02 recovery/session increment implemented: selected backup factor, isolated recovery client, global ID signout on password change, local cleanup and partial-success notice. Verify CI, provider-backed recovery and session expiry; remaining B02 work includes isolated RLS tests, moderate audit review, authorized staging access and product session contracts. No global product logout claim.
 
 Recovery increment passed normal CI on 971b4aa (49357191184). Next isolated RLS tests and moderate dependency review; live staging gates remain open.
+
+ID-B02 database increment: isolated RLS CI harness added, with eight scenario groups. Verify new CI, assess moderate findings from structured audit, and obtain dedicated staging access. Draft SQL remains undeployed; no decision on authoritative membership writes or production release.

@@ -19,3 +19,7 @@
 ## 2026-12-14 · ID-B02 recovery
 - Added backup-authenticator selection and isolated request-local recovery, same-subject MFA verification, global ID signout after password change and explicit partial-success outcome.
 - Added ten synthetic test groups and updated recovery instructions. No new dependencies, migrations or releases. CI and live provider checks pending.
+
+## 2026-12-14 · ID-B02 isolated database tests
+- Added synthetic PostgreSQL 17 policy harness exercising the existing draft schema; integrated as a separate CI job.
+- Enabled structured dependency audit output without weakening high/critical failure gate. No production SQL, dependencies, runtime or authorization-policy changes. CI pending.

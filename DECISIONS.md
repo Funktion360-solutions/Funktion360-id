@@ -23,3 +23,6 @@ Enforce provider-verified AAL2 for the same authenticated staff subject, a verif
 
 ### ID-011 — recovery session isolation and revocation (review pending)
 Recovery uses request-local publishable-key auth without browser persistence. User explicitly selects primary or registered backup TOTP; no automatic multi-factor guessing and no MFA bypass. Global ID signout is attempted only after successful password change; partial failure is disclosed. Existing access tokens may survive until expiry; product-local sessions require separate contracts. Lost-all-factors recovery remains a reviewed support process, not automatic reset.
+
+### ID-012 — isolated RLS test harness (implementation choice, review pending)
+Use a disposable PostgreSQL 17 service in CI, minimal synthetic auth.uid and roles, and the exact existing draft SQL. Fail on denied expected access or permitted forbidden access. No real credentials or hosted data. This does not emulate Supabase Auth, Data API or live grants. No new membership write authority. Keep high/critical audit gate and emit structured audit results for review.

@@ -24,3 +24,5 @@ Framework remediation candidate passed rehearsal 49347711104; normal CI on final
 Staff identity lookup requires verified AAL2, subject binding, enrolled verified factor, active staff and explicit permission. Automated negative tests exercise the authorization gate. Provider-backed staging tests and tenant isolation remain acceptance requirements. Existing personal-account MFA behavior unchanged.
 
 ID-B02 recovery increment: explicit backup TOTP, isolated request-local recovery, global ID refresh-token signout after successful reset and explicit partial-success handling. Provider-backed staging verification, revocation latency and product logout remain open.
+
+ID-B02 database increment: disposable PostgreSQL CI exercises draft profile ownership, membership/organization isolation, mutation restrictions and membership suspension. This is not a deployed schema or a proof of provider-backed isolation.

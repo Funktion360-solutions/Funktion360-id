@@ -33,3 +33,6 @@ Previous documentation HEAD 229a79c8c9f5db1b32f382cf093fa558d73663e7 passed norm
 
 ## Recovery CI verification
 Source SHA 971b4aa2d3697c170087af3747493ff28d8edf26: ID CI 49357191184 passed locked install, unit/regression tests, typecheck, production build and high/critical audit. Other observed runs: 49357202496 ID CI completed success; 49357191860 PR #1 in_progress pending; 49357191184 ID CI completed success. Synthetic tests only; actual provider session isolation, backup TOTP and revocation latency still require staging. Recovery implementation is CI-tested, not production accepted.
+
+## ID-B02 database test increment
+Recovery source 971b4aa passed CI and CodeQL; documentation HEAD 3922a3a passed both normal CI runs. Added ephemeral PostgreSQL 17 CI job testing the exact undeployed identity schema with synthetic auth roles and subjects. Eight scenario groups cover ownership, isolation, membership mutation denial and suspension. Audit JSON reporting retains the high/critical gate. New CI pending; no live schema/config verified or changed.
