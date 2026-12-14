@@ -28,3 +28,6 @@ Source SHA 971b4aa2d3697c170087af3747493ff28d8edf26: ID CI 49357191184 passed lo
 
 ## RLS evidence and audit reporting
 Source fa7aa4257619e6b6e1ffce3b70d2f29eaa4567c6: run 49357925043 job 151896741829 passed all eight RLS scenario groups on PostgreSQL 17.12; job 151896742680 passed high/critical audit (0 high, 0 critical, 7 moderate). The high threshold JSON omits moderate advisory details, so this follow-up adds a separate moderate inventory with validated exit/report handling; it does not weaken the existing blocking gate. New CI pending.
+
+## Moderate remediation evidence
+Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 151918605863, passed locked install, unit/regression tests, typecheck, build and moderate-level audit; audit counts zero low/moderate/high/critical. Registry-generated lockfile SHA256 8270a07cff476080b651944221760174f47531ca119c4e884e68fdc1252a3552 verified. Final normal CI on committed manifest/lockfile pending. No provider/staging acceptance. B03 next: versioned response validation with negative cases, then reviewed staging integration tests.

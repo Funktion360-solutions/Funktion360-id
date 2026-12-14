@@ -26,3 +26,8 @@ Recovery uses request-local publishable-key auth without browser persistence. Us
 
 ### ID-012 — isolated RLS test harness (implementation choice, review pending)
 Use a disposable PostgreSQL 17 service in CI, minimal synthetic auth.uid and roles, and the exact existing draft SQL. Fail on denied expected access or permitted forbidden access. No real credentials or hosted data. This does not emulate Supabase Auth, Data API or live grants. No new membership write authority. Keep high/critical audit gate and emit structured audit results for review.
+
+### ID-013 — targeted dependency remediation (review pending)
+Next.js 16.4.5 selected as common patched version per observed seven moderate advisories; candidate passed. No suppression or broad upgrade.
+### ID-014 — cross-product authority proposal
+Private Governance ADR-ID-001 proposes ID for authentication, Administration for operational organization/membership projection, products for resource authorization. Owner review and Favn360 authority reconciliation required; no adoption or new write path yet.

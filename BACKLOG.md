@@ -36,3 +36,5 @@ ID-B02 database increment: isolated RLS CI harness added, with eight scenario gr
 Eight draft RLS scenario groups passed on fa7aa425 (49357925043). Moderate advisory inventory added; review actual details after new CI. Live staging remains blocked.
 
 B02: assess targeted Next.js 16.4.5 patch in read-only rehearsal; live staging gates remain. B03 draft authority ADR may proceed without runtime integration changes.
+
+B02: 16.4.5 rehearsal passed and exact lockfile committed; verify normal CI. Remaining live provider/staging gates. B03: private ADR-ID-001 proposed; next review authority with owners, implement compatible v1 contract validation/tests and prepare v2 requirements; no migration or rollout until approval.

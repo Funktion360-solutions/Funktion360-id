@@ -23,3 +23,7 @@
 ## 2026-12-14 · ID-B02 isolated database tests
 - Added synthetic PostgreSQL 17 policy harness exercising the existing draft schema; integrated as a separate CI job.
 - Enabled structured dependency audit output without weakening high/critical failure gate. No production SQL, dependencies, runtime or authorization-policy changes. CI pending.
+
+## 2026-12-14 · moderate dependency remediation and integration proposal
+- Next.js 16.4.1 → 16.4.5, checksum-verified generated lockfile; removed temporary rehearsal. Candidate audit found zero vulnerabilities at reported severities; final CI pending.
+- Proposed shared ownership ADR in private Governance. No runtime contract changes or production deployment.

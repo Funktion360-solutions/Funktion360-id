@@ -41,3 +41,6 @@ Recovery source 971b4aa passed CI and CodeQL; documentation HEAD 3922a3a passed 
 Source fa7aa4257619e6b6e1ffce3b70d2f29eaa4567c6: run 49357925043 job 151896741829 passed all eight RLS scenario groups on PostgreSQL 17.12; job 151896742680 passed high/critical audit (0 high, 0 critical, 7 moderate). The high threshold JSON omits moderate advisory details, so this follow-up adds a separate moderate inventory with validated exit/report handling; it does not weaken the existing blocking gate. New CI pending. Live provider/staging isolation remains unverified.
 
 Moderate inventory on da31e7f passed CI; seven findings share Next.js 16.4.5 patch. Candidate rehearsal initiated, no production or manifest change yet.
+
+## B02 dependency remediation and B03 proposal
+Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 151918605863, passed locked install, unit/regression tests, typecheck, build and moderate-level audit; audit counts zero low/moderate/high/critical. Registry-generated lockfile SHA256 8270a07cff476080b651944221760174f47531ca119c4e884e68fdc1252a3552 verified. Final normal CI on committed manifest/lockfile pending. Next.js 16.4.5 committed. B03 authority ADR proposed in private Governance; not approved/adopted. Live staging remains blocked. No release.
