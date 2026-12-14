@@ -3,7 +3,7 @@ import {configured} from '../lib/supabase';
 import {authorizationId,authPath} from '../lib/authorization';
 import {login,signup} from './actions';
 export function Notice({code}:{code?:string}) {
-  const messages:Record<string,string>={invalid:'Kontrollér felterne. Adgangskoden skal være 12–128 tegn.',failed:'Handlingen kunne ikke gennemføres. Prøv igen.',confirm:'Hvis oprettelsen kan gennemføres, får du en mail. Bekræft din e-mail før login.',saved:'Din profil er gemt.',password_reset:'Din adgangskode er ændret. Log ind med din nye adgangskode.',database:'Profilen kunne ikke gemmes. Databasefundamentet skal være installeret.'};
+  const messages:Record<string,string>={invalid:'Kontrollér felterne. Adgangskoden skal være 12–128 tegn.',failed:'Handlingen kunne ikke gennemføres. Prøv igen.',confirm:'Hvis oprettelsen kan gennemføres, får du en mail. Bekræft din e-mail før login.',saved:'Din profil er gemt.',password_reset:'Din adgangskode er ændret. Log ind med din nye adgangskode.',password_reset_sessions_unconfirmed:'Din adgangskode er ændret, men vi kunne ikke bekræfte logout på alle enheder. Log ind med den nye adgangskode og kontakt support.',database:'Profilen kunne ikke gemmes. Databasefundamentet skal være installeret.'};
   return code && messages[code] ? <p role="status" className="notice">{messages[code]}</p> : null;
 }
 export function AuthForm({register,notice,authorization}:{register?:boolean,notice?:string,authorization?:string}) {
