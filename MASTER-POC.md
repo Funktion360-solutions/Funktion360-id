@@ -28,3 +28,5 @@ ID-B02 recovery increment: explicit backup TOTP, isolated request-local recovery
 ID-B02 database increment: disposable PostgreSQL CI exercises draft profile ownership, membership/organization isolation, mutation restrictions and membership suspension. This is not a deployed schema or a proof of provider-backed isolation.
 
 B02 dependency remediation candidate 16.4.5 passed; final CI pending. B03 proposes separate identity, operational membership and product authorization ownership, v1 compatibility and reviewed v2 contracts, session revocation boundaries, pilot acceptance. No runtime contract adoption.
+
+B03 v1 shared SDK parsers and server-only Administration transport are implemented in ID; strict wire validation and display projections, no entitlement semantics. Existing producer unchanged. Synthetic CI pending and staging/owner review remain.

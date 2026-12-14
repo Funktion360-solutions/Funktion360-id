@@ -27,3 +27,6 @@
 ## 2026-12-14 · moderate dependency remediation and integration proposal
 - Next.js 16.4.1 → 16.4.5, checksum-verified generated lockfile; removed temporary rehearsal. Candidate audit found zero vulnerabilities at reported severities; final CI pending.
 - Proposed shared ownership ADR in private Governance. No runtime contract changes or production deployment.
+
+## 2026-12-14 · shared v1 display contracts
+- Added SDK contract types, bounded parsers, field allowlisting and server-only Administration transport. Replaced duplicate account display parsing. Added ten test groups; linked existing private workspace SDK with no new external package versions. CI pending. No API producer or production changes.

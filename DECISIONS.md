@@ -31,3 +31,6 @@ Use a disposable PostgreSQL 17 service in CI, minimal synthetic auth.uid and rol
 Next.js 16.4.5 selected as common patched version per observed seven moderate advisories; candidate passed. No suppression or broad upgrade.
 ### ID-014 — cross-product authority proposal
 Private Governance ADR-ID-001 proposes ID for authentication, Administration for operational organization/membership projection, products for resource authorization. Owner review and Favn360 authority reconciliation required; no adoption or new write path yet.
+
+### ID-015 — v1 display contract consolidation (review pending)
+Reuse private identity-client workspace subpath for pure typed parsers; existing v1 paths, issuer/subject binding, role/status values and null-vs-empty semantics retained. Reject malformed/duplicate organization and request IDs, retain multiple registrations for same system, allow unknown product system names as display only. Return only allowed fields. Server transport retains trusted origin, no redirects/cache, timeout and bounded body. No entitlement or new membership write authority. Live contract compatibility requires staging review.

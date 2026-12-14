@@ -44,3 +44,6 @@ Moderate inventory on da31e7f passed CI; seven findings share Next.js 16.4.5 pat
 
 ## B02 dependency remediation and B03 proposal
 Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 151918605863, passed locked install, unit/regression tests, typecheck, build and moderate-level audit; audit counts zero low/moderate/high/critical. Registry-generated lockfile SHA256 8270a07cff476080b651944221760174f47531ca119c4e884e68fdc1252a3552 verified. Final normal CI on committed manifest/lockfile pending. Next.js 16.4.5 committed. B03 authority ADR proposed in private Governance; not approved/adopted. Live staging remains blocked. No release.
+
+## B03 v1 SDK contract increment
+Final Next.js 16.4.5 source ffe8a7e84417944c7a93f5074e173e1e631bb3f0 passed both CI runs 49364394729/49364408273 and CodeQL 49364393836. Added SDK display contracts and shared server transport consumed by ID account; stricter validation, no API wire-format or ownership changes. Ten synthetic test groups; new CI and staging pending.

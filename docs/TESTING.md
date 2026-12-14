@@ -31,3 +31,6 @@ Source fa7aa4257619e6b6e1ffce3b70d2f29eaa4567c6: run 49357925043 job 15189674182
 
 ## Moderate remediation evidence
 Candidate run 49364020461 on f1ffc914e18b5114ef1e10ed9db608cc6034c33b, job 151918605863, passed locked install, unit/regression tests, typecheck, build and moderate-level audit; audit counts zero low/moderate/high/critical. Registry-generated lockfile SHA256 8270a07cff476080b651944221760174f47531ca119c4e884e68fdc1252a3552 verified. Final normal CI on committed manifest/lockfile pending. No provider/staging acceptance. B03 next: versioned response validation with negative cases, then reviewed staging integration tests.
+
+## B03 SDK verification plan
+Final framework source ffe8a7e84417944c7a93f5074e173e1e631bb3f0 passed CI 49364394729/49364408273 and CodeQL 49364393836. `packages/identity-client/test/contracts.test.ts` adds ten groups: empty/unavailable, issuer/subject/version, supported role/status, malformed rows, duplicate IDs, field allowlist, product registration compatibility, invalid product rows, duplicate request IDs and collection bounds. New CI pending. Transport/producer staging tests: real bearer validation, wrong client/audience/scope, expired/revoked token, timeouts, oversized responses, no cross-user/cache leak, confirm actual projection compatibility. No live evidence or new authorization.
