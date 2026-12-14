@@ -34,3 +34,5 @@ Recovery increment passed normal CI on 971b4aa (49357191184). Next isolated RLS 
 ID-B02 database increment: isolated RLS CI harness added, with eight scenario groups. Verify new CI, assess moderate findings from structured audit, and obtain dedicated staging access. Draft SQL remains undeployed; no decision on authoritative membership writes or production release.
 
 Eight draft RLS scenario groups passed on fa7aa425 (49357925043). Moderate advisory inventory added; review actual details after new CI. Live staging remains blocked.
+
+B02: assess targeted Next.js 16.4.5 patch in read-only rehearsal; live staging gates remain. B03 draft authority ADR may proceed without runtime integration changes.

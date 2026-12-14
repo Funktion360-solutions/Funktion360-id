@@ -28,3 +28,6 @@ Parent 3922a3a5afb15f7a0e91a6674337aabc891bd191. Recovery source CI 49357191184/
 
 ## RLS verification and moderate inventory
 Source fa7aa4257619e6b6e1ffce3b70d2f29eaa4567c6: run 49357925043 job 151896741829 passed all eight RLS scenario groups on PostgreSQL 17.12; job 151896742680 passed high/critical audit (0 high, 0 critical, 7 moderate). The high threshold JSON omits moderate advisory details, so this follow-up adds a separate moderate inventory with validated exit/report handling; it does not weaken the existing blocking gate. New CI pending. Follow-up files: .github/workflows/id-ci.yml, scripts/report-audit.mjs, four documentation files. No schema/runtime change. Next inspect individual moderate advisory details, review remediation and staging gates. No production changes.
+
+## Moderate remediation rehearsal
+Parent da31e7fdf4cedcca1d270815be264d8f642bf518 passed CI 49358158005/49358170378 and CodeQL 49358157712. Audit identified seven moderate findings in Next.js; common patched version 16.4.5. Temporary read-only candidate workflow added; no manifest/lock change yet. Next retrieve candidate lockfile and checksum, commit exact version if checks pass, remove workflow. B03 proposal may be prepared in parallel, not adopted before review.
