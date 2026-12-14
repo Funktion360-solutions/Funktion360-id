@@ -20,3 +20,6 @@ ID-009 implementation: exact Next.js 16.4.1 chosen as common patched version per
 
 ### ID-010 — privileged staff identity lookup (implementation choice, review pending)
 Enforce provider-verified AAL2 for the same authenticated staff subject, a verified enrolled factor, active staff status and explicit people.read permission before privileged lookup. Deny missing/failed checks. Preserve response contract and general personal-account MFA policy. This is not global MFA enforcement or immediate session revocation. Administration integration acceptance and review required.
+
+### ID-011 — recovery session isolation and revocation (review pending)
+Recovery uses request-local publishable-key auth without browser persistence. User explicitly selects primary or registered backup TOTP; no automatic multi-factor guessing and no MFA bypass. Global ID signout is attempted only after successful password change; partial failure is disclosed. Existing access tokens may survive until expiry; product-local sessions require separate contracts. Lost-all-factors recovery remains a reviewed support process, not automatic reset.

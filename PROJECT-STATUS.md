@@ -27,3 +27,6 @@ Final normal CI on 0f3fd49fa010d0776f5b10dc0211c4b6c7786f8b passed (49348018454 
 
 ## ID-B02 verification
 On source commit 75deb9383adb0c5acbdd2295895331d141e99336, GitHub ID CI runs 49348935054 and 49348953598 passed locked install, unit/regression tests, typecheck, production build and high/critical audit; CodeQL job 151864503265 in run 49348935586 passed. This evidence is for the source commit, not a later documentation-only commit. No live endpoint, provider, RLS or staging acceptance. Staff hardening is implemented and CI-tested. B02 remains open pending provider/staging evidence, recovery/session review and moderate dependency review.
+
+## ID-B02 recovery increment
+Previous documentation HEAD 229a79c8c9f5db1b32f382cf093fa558d73663e7 passed normal CI and CodeQL (49349221897, 49349245992, 49349226195). Recovery now supports explicit primary/backup TOTP selection, request-local auth, global ID refresh-token revocation after password change and separate partial-success notice. Synthetic tests added; current CI and live provider acceptance pending. No production changes.

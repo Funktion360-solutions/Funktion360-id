@@ -15,3 +15,7 @@
 
 ## 2026-12-14 · ID-B02 staff authorization
 - Recorded successful B01 final CI. Added verified second-factor assurance and subject binding to staff identity lookup, preserving active staff and permission requirements. Added negative unit tests. No database or production changes; new CI and staging verification pending.
+
+## 2026-12-14 · ID-B02 recovery
+- Added backup-authenticator selection and isolated request-local recovery, same-subject MFA verification, global ID signout after password change and explicit partial-success outcome.
+- Added ten synthetic test groups and updated recovery instructions. No new dependencies, migrations or releases. CI and live provider checks pending.

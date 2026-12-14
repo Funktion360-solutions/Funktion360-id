@@ -16,3 +16,6 @@ Final [run 49348018454](https://github.com/Funktion360-solutions/Funktion360-id/
 
 ## ID-B02 source verification
 On source commit 75deb9383adb0c5acbdd2295895331d141e99336, GitHub ID CI runs 49348935054 and 49348953598 passed locked install, unit/regression tests, typecheck, production build and high/critical audit; CodeQL job 151864503265 in run 49348935586 passed. This evidence is for the source commit, not a later documentation-only commit. No live endpoint, provider, RLS or staging acceptance.
+
+## Recovery increment
+`apps/web/test/recovery-flow.test.ts` adds ten synthetic test groups for factor selection, primary/backup selection order, denied MFA/assurance, mismatched subject, changed factor, no enrolled factor, unsupported factor, update failure and global revocation failure/exception. CI pending. Staging: mail link GET must not consume token; confirm primary and backup recovery, wrong code requires new link, token replay denied, no auth cookies on failed or successful isolated recovery, global ID refresh-token revocation and access-token expiry, separate product sessions, partial failure notice and provider-side direct API enforcement. No live proof yet.
