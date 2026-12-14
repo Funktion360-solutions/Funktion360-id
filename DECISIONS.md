@@ -1,0 +1,11 @@
+# Decision register
+| ID | Date | Status | Decision / source |
+|---|---|---|---|
+| ID-001 | 2026-12-14 | Approved scope | ID is the central identity platform; user brief and shared Governance |
+| ID-002 | 2026-12-14 | Existing baseline | Supabase Auth and server-side OIDC client; docs/implementation.md |
+| ID-003 | 2026-12-14 | Existing baseline | Preserve product-local identifiers and resource authorization; docs/implementation.md |
+| ID-004 | 2026-12-14 | Proposed | Formalize membership authority with Administration; avoid duplicate write paths |
+| ID-005 | 2026-12-14 | Proposed | Risk-tiered MFA/passkeys, revocation and recovery model; review with Governance before rollout |
+| ID-006 | 2026-12-14 | Proposed | Align design with verified Funktion360 brand assets, retain current UI until review |
+| ID-007 | 2026-12-14 | Proposed | Maintain existing provider pending evidence-based federation decision |
+Owner: product owner to be confirmed through Governance. Cross-product ADRs must be approved and linked before implementation.

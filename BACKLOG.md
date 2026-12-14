@@ -1,0 +1,17 @@
+# Backlog · 2026-12-14
+Owner for each task: ID product owner (formal assignment pending); integration owners must participate where relevant.
+| ID | Priority | Work | Acceptance |
+|---|---|---|---|
+| ID-B01 | P0 | Reproducible CI baseline | Frozen pnpm install, unit tests, typecheck, build, dependency review on PR; recorded SHA and results |
+| ID-B02 | P0 | Private security review and staging inventory | Approved access, provider configuration, RLS policy tests, MFA/recovery/session and privileged endpoint negative tests; no secrets in output |
+| ID-B03 | P0 | Integration authority and contracts | ADR with Administration and products; versioned schema and positive/negative contract tests |
+| ID-B04 | P0 | SSO pilot acceptance | Two synthetic accounts, dual proof linking, local RLS/RPC/storage preservation, revocation, rollback and staging evidence |
+| ID-B05 | P1 | Account navigation and design | Approved tokens; responsive, keyboard and accessibility checks; preserve existing paths |
+| ID-B06 | P1 | MFA and recovery lifecycle | Risk-tier policy, step-up, backup/recovery, factor management and audit tests |
+| ID-B07 | P1 | Passkeys capability pilot | Provider-supported WebAuthn enrollment, login, removal, recovery, origin and negative tests |
+| ID-B08 | P1 | Sessions and devices | List/revoke local and remote sessions, verify revocation timing and product logout |
+| ID-B09 | P1 | Organizations and invitations | Single authoritative write path; expiry, replay, role/tenant isolation, last-owner safeguards |
+| ID-B10 | P1 | Product registration, consent, client lifecycle | Approved contracts, scope display, grant/revocation, environment-specific clients |
+| ID-B11 | P1 | Security audit and privacy workflows | Redacted event trail, retention policy, export/deletion workflow, legal and access review |
+| ID-B12 | P2 | Expand product integrations | Separate product acceptance and rollout flags; no sensitive product until approved |
+Dependencies: B02/B03 before B04 and risk-sensitive rollout; B01 first. All subsequent changes require review; no production deployment authorized here.

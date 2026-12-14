@@ -1,0 +1,15 @@
+# Funktion360 ID · Master PoC v0.1
+Date: 2026-12-14. Runtime baseline: 1fb15ce49d0a0148b066ca253ffd460b2f9b7a10. This is a specification and existing-code inventory, not a new working implementation or production acceptance.
+
+## Purpose
+One personal identity across approved products, with verified organization affiliations, account self-service and OAuth/OIDC. Organization accounts are represented by personal users with scoped memberships, not shared passwords. Administration owns operational customer/product workflows; products own resource authorization. API owns API access contracts; Infrastructure owns runtime and secret management; Governance owns standards and cross-product decisions.
+
+## Existing demonstration
+On isolated staging with synthetic users: signup, verify email, login, enroll TOTP and backup factor, logout/login, edit profile, password recovery, consent for a registered test client, view product registrations and Favn360 membership, link a Vores Kok legacy account with dual proof. Distinguish unavailable integrations from empty results. Existing README records a local pilot, not hosted acceptance.
+
+## Target modules
+Personal profile; authentication and step-up; passkeys; recovery; organization context and invitation; roles and scoped claims; product registration display; consent and connected apps; device/session controls; account privacy, export and deletion requests; security activity; client lifecycle; SDK and versioned contracts. No custom identity provider or parallel product registry without ADR. Existing Supabase Auth remains baseline pending capability assessment.
+
+## Acceptance and release
+See BACKLOG.md and docs/TESTING.md. Validate issuer, audience, signature, expiry, state, nonce and PKCE; exact callbacks, isolated client/session stores, revocation and tenant isolation. Verify migrations on staging, protect existing IDs, test rollback. Test a registered synthetic client before expanding rollout. No data migration or production changes in this round. OAuth security reference: https://www.rfc-editor.org/rfc/rfc9700.html. Product integration depends on approved federation or reviewed authorization bridge, never on a mapping alone.
+

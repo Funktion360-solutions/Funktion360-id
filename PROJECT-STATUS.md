@@ -1,0 +1,15 @@
+# Status · 2026-12-14
+Code baseline: [1fb15ce](https://github.com/Funktion360-solutions/Funktion360-id/commit/1fb15ce49d0a0148b066ca253ffd460b2f9b7a10). Status refers to code, not verified production behavior.
+| Area | Implementation | Test / production evidence |
+|---|---|---|
+| Login, signup, email confirmation, profile | Code present | Hosted E2E not verified |
+| Recovery, TOTP and backup factor | Code present | Unit test files present; staging acceptance pending |
+| OAuth consent and shared OIDC client | Code present | README documents local pilot; hosted E2E pending |
+| Product registrations and Favn360 memberships | Code present in ID and Administration | Contract and staging tests pending |
+| Organization schema and roles | Partial; SQL draft, read UI | Live RLS/migration state unverified |
+| Sessions | Local logout | Global revocation and device management planned |
+| Passkeys, invitations, consent history, privacy workflows, audit timeline | Planned | Not accepted |
+| CI | CodeQL success on baseline | Full build/test/typecheck and RLS evidence pending |
+| Deployment | GitHub Vercel success status on baseline | Production environment and smoke tests not verified |
+No release or runtime changes in this documentation round. See docs/TESTING.md. Internal review evidence belongs in private Governance.
+
