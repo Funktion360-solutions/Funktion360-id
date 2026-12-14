@@ -28,3 +28,5 @@ ID-B01 technical checks passed on 0f3fd49 (49348018454). Review/merge outstandin
 ID-B02 staff gate CI passed on 75deb938. Continue B02 with recovery/session review and isolated policy tests; authorized ID staging access remains a blocker for live checks. Review and merge PR #1 only after applicable gates.
 
 ID-B02 recovery/session increment implemented: selected backup factor, isolated recovery client, global ID signout on password change, local cleanup and partial-success notice. Verify CI, provider-backed recovery and session expiry; remaining B02 work includes isolated RLS tests, moderate audit review, authorized staging access and product session contracts. No global product logout claim.
+
+Recovery increment passed normal CI on 971b4aa (49357191184). Next isolated RLS tests and moderate dependency review; live staging gates remain open.

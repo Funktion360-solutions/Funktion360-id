@@ -30,3 +30,6 @@ On source commit 75deb9383adb0c5acbdd2295895331d141e99336, GitHub ID CI runs 493
 
 ## ID-B02 recovery increment
 Previous documentation HEAD 229a79c8c9f5db1b32f382cf093fa558d73663e7 passed normal CI and CodeQL (49349221897, 49349245992, 49349226195). Recovery now supports explicit primary/backup TOTP selection, request-local auth, global ID refresh-token revocation after password change and separate partial-success notice. Synthetic tests added; current CI and live provider acceptance pending. No production changes.
+
+## Recovery CI verification
+Source SHA 971b4aa2d3697c170087af3747493ff28d8edf26: ID CI 49357191184 passed locked install, unit/regression tests, typecheck, production build and high/critical audit. Other observed runs: 49357202496 ID CI completed success; 49357191860 PR #1 in_progress pending; 49357191184 ID CI completed success. Synthetic tests only; actual provider session isolation, backup TOTP and revocation latency still require staging. Recovery implementation is CI-tested, not production accepted.
