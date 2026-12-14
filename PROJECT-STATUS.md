@@ -24,3 +24,6 @@ Next.js 16.4.1 candidate passed frozen install, tests, typecheck, build and high
 
 ## ID-B01 acceptance evidence and ID-B02 increment
 Final normal CI on 0f3fd49fa010d0776f5b10dc0211c4b6c7786f8b passed (49348018454 and 49348033862); CodeQL 49348019555 passed. Technical B01 acceptance achieved; review/merge and production release remain separate. B02 adds stricter staff identity lookup authorization and negative unit tests. New CI, authorized staging and live provider/RLS verification pending. No production changes.
+
+## ID-B02 verification
+On source commit 75deb9383adb0c5acbdd2295895331d141e99336, GitHub ID CI runs 49348935054 and 49348953598 passed locked install, unit/regression tests, typecheck, production build and high/critical audit; CodeQL job 151864503265 in run 49348935586 passed. This evidence is for the source commit, not a later documentation-only commit. No live endpoint, provider, RLS or staging acceptance. Staff hardening is implemented and CI-tested. B02 remains open pending provider/staging evidence, recovery/session review and moderate dependency review.

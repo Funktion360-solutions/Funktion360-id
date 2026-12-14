@@ -24,3 +24,5 @@ ID-B01: test/typecheck/build passed, audit failed on cfa8e14 (run 49346558823). 
 ID-B01: patched candidate passed rehearsal 49347711104; matching manifest and lockfile committed, normal CI and review pending. Seven moderate findings require risk review in B02; no claim of zero vulnerabilities.
 
 ID-B01 technical checks passed on 0f3fd49 (49348018454). Review/merge outstanding. ID-B02 in progress: staff authorization code and negative tests added; staging integration tests, identity project access, provider configuration, RLS verification, recovery/session review and moderate dependency review remain. Do not mark B02 complete until acceptance evidence exists.
+
+ID-B02 staff gate CI passed on 75deb938. Continue B02 with recovery/session review and isolated policy tests; authorized ID staging access remains a blocker for live checks. Review and merge PR #1 only after applicable gates.

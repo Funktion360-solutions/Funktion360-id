@@ -13,3 +13,6 @@ Next: Node 24, pnpm 11.25.0, pnpm install --frozen-lockfile, pnpm test, pnpm typ
 
 ## Final ID-B01 evidence and ID-B02 tests
 Final [run 49348018454](https://github.com/Funktion360-solutions/Funktion360-id/actions/runs/49348018454) on 0f3fd49fa010d0776f5b10dc0211c4b6c7786f8b passed all normal CI checks; PR CI 49348033862 and CodeQL 49348019555 passed. ID-B02 adds five tests in apps/web/test/staff-identity-access.test.ts covering bearer validation, unauthenticated user, failed/mismatched/lower assurance claims, absent verified factors, denied staff status/permission and successful gate. Tests use synthetic adapters; no claim of provider integration, endpoint E2E or session revocation verification. New CI pending. Staging must exercise real Administration lookup with AAL1/AAL2 and permissions; verify unchanged response, no privileged call on denial, stale sessions and tenant boundaries. No production data used.
+
+## ID-B02 source verification
+On source commit 75deb9383adb0c5acbdd2295895331d141e99336, GitHub ID CI runs 49348935054 and 49348953598 passed locked install, unit/regression tests, typecheck, production build and high/critical audit; CodeQL job 151864503265 in run 49348935586 passed. This evidence is for the source commit, not a later documentation-only commit. No live endpoint, provider, RLS or staging acceptance.
