@@ -19,3 +19,6 @@ Secret-free CI and additional regression cases for authorization, MFA and recove
 ID-B01 verification: baseline functional CI passed; dependency gate remains blocked pending patched framework acceptance. No staging acceptance or rollout.
 
 Framework remediation candidate passed rehearsal 49347711104; normal CI on final manifest/lockfile and release review remain required. No functional scope change.
+
+## ID-B02 security increment
+Staff identity lookup requires verified AAL2, subject binding, enrolled verified factor, active staff and explicit permission. Automated negative tests exercise the authorization gate. Provider-backed staging tests and tenant isolation remain acceptance requirements. Existing personal-account MFA behavior unchanged.

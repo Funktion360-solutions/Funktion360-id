@@ -21,3 +21,6 @@ On cfa8e14a9fafb7c5a9b8731eea7f07ea946306b2, CI run 49346558823 passed frozen in
 
 ## ID-B01 remediation candidate
 Next.js 16.4.1 candidate passed frozen install, tests, typecheck, build and high/critical audit in rehearsal run 49347711104. Matching manifest and checksum-verified generated lockfile are committed in this increment; normal CI and review pending. Seven moderate audit findings remain. No production release.
+
+## ID-B01 acceptance evidence and ID-B02 increment
+Final normal CI on 0f3fd49fa010d0776f5b10dc0211c4b6c7786f8b passed (49348018454 and 49348033862); CodeQL 49348019555 passed. Technical B01 acceptance achieved; review/merge and production release remain separate. B02 adds stricter staff identity lookup authorization and negative unit tests. New CI, authorized staging and live provider/RLS verification pending. No production changes.

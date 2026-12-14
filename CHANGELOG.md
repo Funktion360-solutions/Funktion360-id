@@ -12,3 +12,6 @@
 
 ## 2026-12-14 · framework remediation
 - Upgraded Next.js 16.3.6 to 16.4.1 with registry-generated lockfile verified against SHA256. Removed temporary rehearsal workflow. Candidate tests/build/high-critical audit passed; final CI pending. No deployment.
+
+## 2026-12-14 · ID-B02 staff authorization
+- Recorded successful B01 final CI. Added verified second-factor assurance and subject binding to staff identity lookup, preserving active staff and permission requirements. Added negative unit tests. No database or production changes; new CI and staging verification pending.
