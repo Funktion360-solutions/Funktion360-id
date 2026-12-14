@@ -36,3 +36,6 @@ Source SHA 971b4aa2d3697c170087af3747493ff28d8edf26: ID CI 49357191184 passed lo
 
 ## ID-B02 database test increment
 Recovery source 971b4aa passed CI and CodeQL; documentation HEAD 3922a3a passed both normal CI runs. Added ephemeral PostgreSQL 17 CI job testing the exact undeployed identity schema with synthetic auth roles and subjects. Eight scenario groups cover ownership, isolation, membership mutation denial and suspension. Audit JSON reporting retains the high/critical gate. New CI pending; no live schema/config verified or changed.
+
+## RLS verification
+Source fa7aa4257619e6b6e1ffce3b70d2f29eaa4567c6: run 49357925043 job 151896741829 passed all eight RLS scenario groups on PostgreSQL 17.12; job 151896742680 passed high/critical audit (0 high, 0 critical, 7 moderate). The high threshold JSON omits moderate advisory details, so this follow-up adds a separate moderate inventory with validated exit/report handling; it does not weaken the existing blocking gate. New CI pending. Live provider/staging isolation remains unverified.
