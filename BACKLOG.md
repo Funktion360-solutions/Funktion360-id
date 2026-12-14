@@ -18,3 +18,5 @@ Dependencies: B02/B03 before B04 and risk-sensitive rollout; B01 first. All subs
 
 ## ID-B01 progress
 Workflow and regression cases implemented; pending run verification and review. Resolve any failures before closing B01. B02 follows acceptance.
+
+ID-B01: test/typecheck/build passed, audit failed on cfa8e14 (run 49346558823). Resolve dependency finding with generated lockfile and full rerun; B02 remains next after acceptance.

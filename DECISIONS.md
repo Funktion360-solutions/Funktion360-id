@@ -12,3 +12,6 @@ Owner: product owner to be confirmed through Governance. Cross-product ADRs must
 
 ### ID-008 — CI implementation choice, pending review
 Node 24, pinned pnpm 11.25.0 and SHA-pinned actions, read-only permissions, no production secrets or deploy steps. Independent high/critical dependency audit; no suppression of failures. CI is distinct from release acceptance.
+
+### ID-009 — dependency remediation (review pending)
+Resolve the smallest supported patched framework version in a temporary read-only CI rehearsal. Commit only the registry-generated lockfile and matching manifest after review; remove the rehearsal workflow. Keep the high/critical audit gate unchanged. No deployment until release review.

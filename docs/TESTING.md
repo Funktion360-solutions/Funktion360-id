@@ -4,3 +4,6 @@ Next: Node 24, pnpm 11.25.0, pnpm install --frozen-lockfile, pnpm test, pnpm typ
 
 ## ID-B01 increment
 `.github/workflows/id-ci.yml` uses Node 24, pnpm 11.25.0, frozen install, unit/regression tests, typecheck and build; independent high/critical audit. `apps/web/test/security-boundaries.test.ts` adds five tests. No production secrets or deployment. Record actual SHA, job results and failures before acceptance. Previous CodeQL PR run 49344669934 passed. Unit tests do not establish live auth, provider compatibility or tenant isolation.
+
+## CI evidence 2026-12-14
+[Run 49346558823](https://github.com/Funktion360-solutions/Funktion360-id/actions/runs/49346558823), SHA cfa8e14a9fafb7c5a9b8731eea7f07ea946306b2: job 151855890694 passed locked install, tests, typecheck and build; audit job 151855891021 failed. CodeQL PR run 49346556197 passed. Temporary dependency rehearsal uses pinned pnpm, targeted exact version, emits only generated lockfile and checksum, then runs the full checks without credentials or production access. Candidate acceptance requires matching manifest and lockfile committed, normal CI passing, review and release checks.

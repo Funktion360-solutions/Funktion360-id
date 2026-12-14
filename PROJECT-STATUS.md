@@ -15,3 +15,6 @@ No release or runtime changes in this documentation round. See docs/TESTING.md. 
 
 ## ID-B01 update
 CI workflow and five additional regression tests implemented on PR branch; actual CI job results pending. Previous CodeQL run 49344669934 passed but is not full functional CI. Runtime unchanged.
+
+## ID-B01 evidence
+On cfa8e14a9fafb7c5a9b8731eea7f07ea946306b2, CI run 49346558823 passed frozen install, unit/regression tests, typecheck and build. Dependency audit failed; release acceptance remains blocked. Candidate dependency update rehearsal added; not a committed runtime upgrade or release.

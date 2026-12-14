@@ -6,3 +6,6 @@
 
 ## 2026-12-14 · ID-B01
 - Added pinned GitHub Actions workflow for locked install, tests, typecheck, build and dependency audit; five regression tests for existing helpers. No runtime or database changes. Acceptance pending job evidence.
+
+## 2026-12-14 · ID-B01 verification
+- Recorded CI results and added a temporary, read-only dependency update rehearsal. No runtime manifest or lockfile change yet.

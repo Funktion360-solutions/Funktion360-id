@@ -15,3 +15,5 @@ See BACKLOG.md and docs/TESTING.md. Validate issuer, audience, signature, expiry
 
 ## Verification increment ID-B01
 Secret-free CI and additional regression cases for authorization, MFA and recovery boundaries. Acceptance requires observed successful jobs; staging demonstration and live RLS checks remain separate.
+
+ID-B01 verification: baseline functional CI passed; dependency gate remains blocked pending patched framework acceptance. No staging acceptance or rollout.

@@ -4,3 +4,6 @@ Read existing README and docs/implementation.md, sso-setup.md, deployment.md, re
 
 ## ID-B01 increment
 Parent e173a2be40e800d603cfd3f79932a2f234b232ca; extend PR #1 on docs/id-governance-baseline. Added `.github/workflows/id-ci.yml`, `apps/web/test/security-boundaries.test.ts` and updated seven status/plan/test docs. No runtime changes, dependencies, migrations or production configuration changes. Rollback: revert this CI/test/docs commit. Prior CodeQL run 49344669934 passed; new full CI pending. Next: inspect actual CI jobs, fix failures, record evidence, then B02. Governance private PR #7 records preliminary risks. Integration ownership unchanged.
+
+## ID-B01 verification and remediation
+Parent cfa8e14a9fafb7c5a9b8731eea7f07ea946306b2; functional CI passed and dependency audit failed (run 49346558823). Added `.github/workflows/id-dependency-rehearsal.yml` plus updates to seven status/plan/test docs. No runtime files changed yet. Next: read candidate job logs, recover generated lockfile between markers and verify SHA256; commit matching manifest and lockfile, remove temporary workflow, rerun normal CI and record results. No audit suppression. No production changes. Rollback: revert temporary workflow/docs commit. B02 after B01 acceptance; Governance private review remains relevant.
