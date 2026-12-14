@@ -15,3 +15,6 @@ Owner for each task: ID product owner (formal assignment pending); integration o
 | ID-B11 | P1 | Security audit and privacy workflows | Redacted event trail, retention policy, export/deletion workflow, legal and access review |
 | ID-B12 | P2 | Expand product integrations | Separate product acceptance and rollout flags; no sensitive product until approved |
 Dependencies: B02/B03 before B04 and risk-sensitive rollout; B01 first. All subsequent changes require review; no production deployment authorized here.
+
+## ID-B01 progress
+Workflow and regression cases implemented; pending run verification and review. Resolve any failures before closing B01. B02 follows acceptance.

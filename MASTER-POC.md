@@ -13,3 +13,5 @@ Personal profile; authentication and step-up; passkeys; recovery; organization c
 ## Acceptance and release
 See BACKLOG.md and docs/TESTING.md. Validate issuer, audience, signature, expiry, state, nonce and PKCE; exact callbacks, isolated client/session stores, revocation and tenant isolation. Verify migrations on staging, protect existing IDs, test rollback. Test a registered synthetic client before expanding rollout. No data migration or production changes in this round. OAuth security reference: https://www.rfc-editor.org/rfc/rfc9700.html. Product integration depends on approved federation or reviewed authorization bridge, never on a mapping alone.
 
+## Verification increment ID-B01
+Secret-free CI and additional regression cases for authorization, MFA and recovery boundaries. Acceptance requires observed successful jobs; staging demonstration and live RLS checks remain separate.

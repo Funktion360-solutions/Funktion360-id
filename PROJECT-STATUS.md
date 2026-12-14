@@ -13,3 +13,5 @@ Code baseline: [1fb15ce](https://github.com/Funktion360-solutions/Funktion360-id
 | Deployment | GitHub Vercel success status on baseline | Production environment and smoke tests not verified |
 No release or runtime changes in this documentation round. See docs/TESTING.md. Internal review evidence belongs in private Governance.
 
+## ID-B01 update
+CI workflow and five additional regression tests implemented on PR branch; actual CI job results pending. Previous CodeQL run 49344669934 passed but is not full functional CI. Runtime unchanged.

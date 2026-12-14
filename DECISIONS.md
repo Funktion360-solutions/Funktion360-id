@@ -9,3 +9,6 @@
 | ID-006 | 2026-12-14 | Proposed | Align design with verified Funktion360 brand assets, retain current UI until review |
 | ID-007 | 2026-12-14 | Proposed | Maintain existing provider pending evidence-based federation decision |
 Owner: product owner to be confirmed through Governance. Cross-product ADRs must be approved and linked before implementation.
+
+### ID-008 — CI implementation choice, pending review
+Node 24, pinned pnpm 11.25.0 and SHA-pinned actions, read-only permissions, no production secrets or deploy steps. Independent high/critical dependency audit; no suppression of failures. CI is distinct from release acceptance.
